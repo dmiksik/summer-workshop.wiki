@@ -1,0 +1,47 @@
+## Generování osobního přístupového tokenu v InvenioRDM
+
+**Cíl:** Každý účastník si vygeneruje svůj Personal Access Token (PAT) potřebný pro autentizaci volání API.
+
+---
+
+#### Postup v InvenioRDM UI
+
+1. **Přihlášení**
+
+   * Otevřete v prohlížeči [https://inveniordm.web.cern.ch](https://inveniordm.web.cern.ch) a přihlaste se svým uživatelským účtem.
+
+2. **Navigace do správy aplikací a tokenů**
+
+   * Klikněte v pravém horním rohu na vaše uživatelské jméno → **Settings**.
+   * V levém menu zvolte **Applications** (někde je pojmenováno “OAuth applications” či “Developer applications”).
+
+3. **Vytvoření tokenu**
+
+   * Pod záložkou **Personal Access Tokens** (nebo podobně) klikněte na **Create token**.
+   * Vyplňte „Name“ např. **Workshop Token**.
+   * U **Scopes** zatrhněte **user\:email** (to stačí pro základní přístup k vašemu účtu a čtení/psaní záznamů).
+
+     > *Pozn.: V defaultní konfiguraci InvenioRDM dědí token oprávnění uživatele, takže pro naše demo postačí tento scope.*
+   * Klikněte na **Save** nebo **Create**.
+
+4. **Uložení tokenu**
+
+   * Okamžitě se vygeneruje dlouhý řetězec znaků (PAT).
+   * **Zkopírujte** ho do schránky (Clipboard).
+   * Vložte do textového souboru nebo přímo do vašeho Hoppscotch profilu (nebo Jupyter notebooku pod proměnnou `TOKEN`).
+   * *Důležité:* Tento řetězec uložte, později ho už NEBUDETE moci znovu zobrazit!
+
+---
+
+> 🔐 **Bezpečnostní poznámka:**
+> Nikomu svůj token nesdělujte. Pokud se obáváte, že unikl, vraťte se do UI a token smažte.
+
+---
+
+Po dokončení tohoto kroku máte **funkční token**, který vložíte jako hod­notu hlavičky
+
+```
+Authorization: Bearer <váš-token>
+```
+
+do všech následujících API volání.

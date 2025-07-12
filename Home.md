@@ -42,7 +42,7 @@
    * Hlavičky: `Content-Type: application/json`, `Authorization: Bearer <token>`
    * Krátká ukázka v Jupyter notebooku, jak vypadá fetch ve `requests` (Python).
 
-2. **InvenioRDM Token**
+2. [**InvenioRDM Token**](2.-InvenioRDM-Token)
 
    * V UI /account/settings/applications → Create token → vyber jen `user:email`.
    * Kopie tokenu do schránky.
