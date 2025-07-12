@@ -47,7 +47,7 @@
    * V UI /account/settings/applications → Create token → vyber jen `user:email`.
    * Kopie tokenu do schránky.
 
-3. **GET /api/records**
+3. [**GET /api/records**](3.-GET-api-records)
 
    * Otevřít Swagger UI ([https://inveniordm.web.cern.ch/api/](https://inveniordm.web.cern.ch/api/)).
    * Vložit token do “Authorize”, spustit `GET /records`.
