@@ -36,7 +36,7 @@
 
 ### Detaily aktivit
 
-1. [**Úvod k API**](1-uvod-rest-api.md)
+1. [**Úvod k API**](1.-Úvod-k-REST-API.md)
 
    * Metody: GET, POST, PUT, DELETE
    * Hlavičky: `Content-Type: application/json`, `Authorization: Bearer <token>`
