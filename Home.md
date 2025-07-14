@@ -52,7 +52,7 @@
    * Otevřít Swagger UI ([https://inveniordm.web.cern.ch/api/](https://inveniordm.web.cern.ch/api/)).
    * Vložit token do “Authorize”, spustit `GET /records`.
 
-4. **POST /api/records**
+4. [**POST /api/records**](4.-POST-api-records)
 
    * Vytvoření minimálního JSON payloadu:
 
@@ -93,6 +93,8 @@
 
    * Jak napsat jednoduchý Python skript s `requests`.
    * Odkazy na dokumentaci: OpenAPI spec každého repozitáře.
+
+9. **Náhled na RDF metadata (Gemini doc)**
 
 ---
 
