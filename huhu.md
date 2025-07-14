@@ -1,1 +1,0 @@
-<a href="https://www.markdownguide.org" target="_tab">Learn Markdown!</a>
