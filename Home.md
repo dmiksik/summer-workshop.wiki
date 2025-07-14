@@ -11,7 +11,7 @@
 **Potřebné prostředí a nástroje (vše web-based):**
 * Prohlížeč Brave / Firefox / Chrome
 * Webový API klient **Hoppscotch**: [https://hoppscotch.io](https://hoppscotch.io)
-* **JupyterLab** běžící na e-INFRA.CZ JupyterHubu (pro kick-off notebooky a společné demo)
+* **JupyterLab** běžící v JupyterHubu e-INFRA.CZ (pro kick-off notebooky a společné demo)
 
 ---
 
@@ -38,15 +38,15 @@
    * Hlavičky: `Content-Type: application/json`, `Authorization: Bearer <token>`
    * Krátká ukázka v Jupyter notebooku, jak vypadá fetch ve `requests` (Python).
 
-2. [**InvenioRDM Token**](2.-InvenioRDM-Token)
-
-   * V UI /account/settings/applications → Create token → vyber jen `user:email`.
-   * Kopie tokenu do schránky.
-
-3. [**GET /api/records**](3.-GET-api-records)
+2. [**GET /api/records**](2.-GET-api-records)
 
    * Otevřít Swagger UI ([https://inveniordm.web.cern.ch/api/](https://inveniordm.web.cern.ch/api/)).
    * Vložit token do “Authorize”, spustit `GET /records`.
+
+3. [**InvenioRDM Token**](3.-Sandbox-Zenodo-Token)
+
+   * V UI /account/settings/applications → Create token → vyber jen `user:email`.
+   * Kopie tokenu do schránky.
 
 4. [**POST /api/records**](4.-POST-api-records)
 
