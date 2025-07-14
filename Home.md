@@ -1,21 +1,17 @@
 # Summer Workshop 2025
-**Workshop: „Automatizované vkládání a správa záznamů v datových repozitářích přes REST API“**  
-**Délka:** 120 min  
-**Účastníci:** 25 běžných zaměstnanců s vlastními notebooky (bez nutnosti lokální instalace)
+## Workshop: „Jak dostat data do repozitáře“
 
-**Cílové repozitáře:** 
-* InvenioRDM @ CERN ([https://inveniordm.web.cern.ch](https://inveniordm.web.cern.ch))
+**Délka:** 120 min  
+
+### Cílové repozitáře
+* Sandbox Zenodo @ CERN: [sandbox.zenodo.org](https://sandbox.zenodo.org)
 * DSpace Demo ([https://demo.dspace.org](https://demo.dspace.org))
 * Islandora Sandbox ([https://sandbox.islandora.ca](https://sandbox.islandora.ca))
 
 **Potřebné prostředí a nástroje (vše web-based):**
-* Prohlížeč Google Chrome / Firefox
-* Webové API clienty (bez instalace):
-
-  * **Hoppscotch** ([https://hoppscotch.io](https://hoppscotch.io)) – lehký webový Postman-like nástroj
-  * **Swagger UI** nebo **API Explorer** zabudovaný v každém repozitáři
+* Prohlížeč Brave / Firefox / Chrome
+* Webový API klient **Hoppscotch**: [https://hoppscotch.io](https://hoppscotch.io)
 * **JupyterLab** běžící na e-INFRA.CZ JupyterHubu (pro kick-off notebooky a společné demo)
-* Příkazový řádek přes webové Cloud Shell (web-based terminal) – součást e-INFRA.CZ
 
 ---
 
