@@ -16,7 +16,7 @@
    * osahat si, jak vypadá ta strojová čitelnost
 
 5. **Sdílení zkušeností a zapojení účastníků**
-   * máte různé úrovně znalostí – prosím rovnou vstupujte, jsem jednooký mezi vidoucími
+   * máte různé úrovně znalostí – **prosím rovnou vstupujte, jsem jednooký mezi vidoucími**
 
 ### Porostředí a nástroje (vše web-based)
 * Prohlížeč Brave / Firefox / Chrome
