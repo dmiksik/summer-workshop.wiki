@@ -12,10 +12,10 @@
    * programový kód nevznikl ručně – produkovaly ho jazykové modely ChatGPT, Claude, Gemini
    * ChatGPT stručný, Claude robustní (umí změnit)
 
-4. Strojová čitelnost dat
+4. **Strojová čitelnost dat**
    * osahat si, jak vypadá ta strojová čitelnost
 
-5. Sdílení zkušeností a zapojení účastníků
+5. **Sdílení zkušeností a zapojení účastníků**
    * máte různé úrovně znalostí – prosím rovnou vstupujte, jsem jednooký mezi vidoucími
 
 ### Cílové repozitáře
