@@ -27,12 +27,11 @@
 * Prohlížeč Brave / Firefox / Chrome
 * Webový API klient **Hoppscotch**: [https://hoppscotch.io](https://hoppscotch.io)
 * **JupyterHub server** běžící v Metacentru-INFRA.CZ 
----
 
 ## Časový harmonogram a aktivity
 
 * Jdeme krok za krokem, máma na to dvě hodiny
----
+
 
 ### Detaily aktivit
 
