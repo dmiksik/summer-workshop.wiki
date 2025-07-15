@@ -18,20 +18,13 @@
 5. **Sdílení zkušeností a zapojení účastníků**
    * máte různé úrovně znalostí – prosím rovnou vstupujte, jsem jednooký mezi vidoucími
 
-### Cílové repozitáře
-* Sandbox Zenodo @ CERN: [sandbox.zenodo.org](https://sandbox.zenodo.org)
-* ~~DSpace Demo ([https://demo.dspace.org](https://demo.dspace.org))~~
-* ~~Islandora Sandbox ([https://sandbox.islandora.ca](https://sandbox.islandora.ca))~~
-
-**Porostředí a nástroje (vše web-based):**
+### Porostředí a nástroje (vše web-based)
 * Prohlížeč Brave / Firefox / Chrome
 * Webový API klient **Hoppscotch**: [https://hoppscotch.io](https://hoppscotch.io)
 * **JupyterHub server** běžící v Metacentru-INFRA.CZ 
 
-## Časový harmonogram a aktivity
-
+### Časový harmonogram a aktivity
 * Jdeme krok za krokem, máma na to dvě hodiny
-
 
 ### Detaily aktivit
 
@@ -51,3 +44,8 @@
 4. [**POST /api/records**](4.-POST-api-records)
 
    * Vytvoření záznamu v sandboxu Zenodo přes REST API, vč. nahrání souboru
+
+### Cílové repozitáře
+* Sandbox Zenodo @ CERN: [sandbox.zenodo.org](https://sandbox.zenodo.org)
+* ~~DSpace Demo ([https://demo.dspace.org](https://demo.dspace.org))~~
+* ~~Islandora Sandbox ([https://sandbox.islandora.ca](https://sandbox.islandora.ca))~~
