@@ -1,7 +1,22 @@
 # Summer Workshop 2025
 ## Workshop: „Jak dostat data do repozitáře“
 
-**Délka:** 120 min  
+1. **Různé způsoby vkládání dat do repozitáře**
+   * vyzkoušet si vložení dat přes webový formulář a pomocí REST API
+   * porovnat přístupy, vidět rozdíly, výhody a limity.
+
+2. **Využití služby JupyterHub z e-INFRA.CZ**
+   * spustit si Jupyter servery a pracovat s připravenými notebooky.
+
+3. **Spolupráce s jazykovými modely**
+   * programový kód nevznikl ručně – produkovaly ho jazykové modely ChatGPT, Claude, Gemini
+   * ChatGPT stručný, Claude robustní (umí změnit)
+
+4. Strojová čitelnost dat
+   * osahat si, jak vypadá ta strojová čitelnost
+
+5. Sdílení zkušeností a zapojení účastníků
+   * máte různé úrovně znalostí – prosím rovnou vstupujte, jsem jednooký mezi vidoucími
 
 ### Cílové repozitáře
 * Sandbox Zenodo @ CERN: [sandbox.zenodo.org](https://sandbox.zenodo.org)
