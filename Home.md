@@ -23,7 +23,7 @@
 * ~~DSpace Demo ([https://demo.dspace.org](https://demo.dspace.org))~~
 * ~~Islandora Sandbox ([https://sandbox.islandora.ca](https://sandbox.islandora.ca))~~
 
-**Potřebné prostředí a nástroje (vše web-based):**
+**Porostředí a nástroje (vše web-based):**
 * Prohlížeč Brave / Firefox / Chrome
 * Webový API klient **Hoppscotch**: [https://hoppscotch.io](https://hoppscotch.io)
 * **JupyterHub server** běžící v Metacentru-INFRA.CZ 
